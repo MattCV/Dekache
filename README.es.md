@@ -3,7 +3,7 @@
 > [Read in English](./README.md)
 
 ## Contexto y Origen del Proyecto
-Este proyecto fue desarrollado como trabajo final de la materia **Auditoría de Software**, en cooperación entre **Mateo Corrales**, **Manuela Palacios** y **Julian Obregón**.
+Este proyecto fue desarrollado como trabajo final de la materia **Calidad de software y auditoría de sistemas**, en cooperación entre **Mateo Corrales**, **Manuela Palacios** y **Julian Obregón**.
 
 La idea surgió a partir de mi experiencia laboral (**Mateo**) en el puesto de comidas rápidas **Dekache**, donde se evidenció la falta de métodos automatizados y la dependencia de procesos manuales en papel para el registro de pedidos, el control de inventario y el seguimiento de ventas y ganancias.
 
@@ -23,8 +23,14 @@ Digitalizar la gestión operativa de un puesto de comidas rápidas a través de 
 - **Slack:** Definición de un estándar de comunicación para el equipo.
 - **Figma:** Diseño y desarrollo de los mockups de la solución.
 
+## Configuración de la Base de Datos
+
+Basta con abrir `database/dekache_schema.sql` en SQL Server Management Studio (SSMS) y ejecutar el script para crear la base de datos y sus tablas. El script principal ya incluye la actualización del esquema de inventario; `database/update_inventory_schema.sql` se conserva en `database/` como respaldo de migración y no es necesario ejecutarlo por separado.
+
+Para configurar la aplicación de Python, copia `db_config.example.py` como `db_config.py` y configura `server` con tu instancia local de SQL Server. Git ignora `db_config.py`.
+
 ## Autores y Contexto Académico
 
 - **Autores:** Mateo Corrales, Manuela Palacios y Julian Obregón.
-- **Asignatura:** Auditoría de Software (Trabajo Final).
+- **Asignatura:** Calidad de software y auditoría de sistemas (Trabajo Final).
 - **Repositorio:** Dekache.
